@@ -1,1 +1,8 @@
-
+streamlit
+yt-dlp
+youtube-transcript-api
+pandas
+numpy
+openpyxl
+google-genai
+altair
